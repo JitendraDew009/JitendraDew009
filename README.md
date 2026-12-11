@@ -248,8 +248,8 @@ I am actively interested in discussing AI engineering, LLM applications, and inn
 **Contact:**
 - Email: dewanganjitendra725@gmail.com
 - LinkedIn: [linkedin.com/in/jitendradewangan/](https://linkedin.com/in/jitendradewangan/)
-- GitHub: [github.com/JitendraDew009](https://github.com/JitendraDew009)
-
+- Portfolio: [jitendradewangan.com](https://jitendradewangan.com/)
+- 
 ---
 
 ---
